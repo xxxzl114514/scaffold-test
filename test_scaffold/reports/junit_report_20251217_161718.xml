@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="12" failures="0" skipped="0" tests="12" time="0.305" timestamp="2025-12-17T16:17:18.928073+08:00" hostname="xxxzl"><testcase classname="" name="tests.test_ai_generate_image" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_ai_generate_image.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_ai_generate_image.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_authentication" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_authentication.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_authentication.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_base" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_base.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_base.py:6: in &lt;module&gt;
+    from helpers.browser_helper import BrowserHelper
+E   ModuleNotFoundError: No module named 'helpers'</error></testcase><testcase classname="" name="tests.test_browse_history" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_browse_history.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_browse_history.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_create_post" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_create_post.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_create_post.py:8: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_history" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_history.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_history.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_image_history" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_image_history.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_image_history.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_other_features" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_other_features.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_other_features.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_post_actions" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_post_actions.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_post_actions.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_prompt_workbench" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_prompt_workbench.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_prompt_workbench.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_recommendations" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_recommendations.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_recommendations.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase><testcase classname="" name="tests.test_search" time="0.000"><error message="collection failure">ImportError while importing test module 'C:\Users\12308\Desktop\swe-test\test_scaffold\tests\test_search.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+..\..\..\anaconda3\Lib\importlib\__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+tests\test_search.py:7: in &lt;module&gt;
+    from tests.test_base import TestBase
+E   ModuleNotFoundError: No module named 'tests.test_base'</error></testcase></testsuite></testsuites>
